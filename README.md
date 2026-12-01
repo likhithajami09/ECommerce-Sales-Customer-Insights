@@ -101,12 +101,11 @@ The goal is to help a retail business understand **what is selling, where, and t
 
 ## 🔄 Project Workflow
 
-1. **Data collection**: Superstore dataset (`data/raw/`)
-2. **Data preparation**: cleaned and updated version of the dataset (`data/cleaned/`)
-3. **Import into MySQL**: steps documented in `docs/import_process.txt`
-4. **SQL analysis**: sales, profit, customer and product queries (`sql/SQL_Analysis.sql`)
-5. **RFM segmentation**: Recency, Frequency and Monetary scores per customer (`data/output/customer_rfm.xls`)
-6. **Dashboard**: interactive Power BI report (`dashboard/`)
+1. **Data collection**: Superstore dataset (`data/`)
+2. **Data preparation**: cleaned and updated version of the dataset (`data/`)
+3. **SQL analysis**: sales, profit, customer and product queries (`sql/SQL_Analysis.sql`)
+4. **RFM segmentation**: Recency, Frequency and Monetary scores per customer (`data/customer_rfm.xls`)
+5. **Dashboard**: interactive Power BI report (`dashboard/`)
 
 ## 📂 Repository Structure
 
